@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Abhijith232373/LeetCode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Abhijith232373/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Abhijith232373/LeetCode/tree/master/0066-plus-one) |
+| [0319-bulb-switcher](https://github.com/Abhijith232373/LeetCode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Abhijith232373/LeetCode/tree/master/0412-fizz-buzz) |
 | [1406-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Abhijith232373/LeetCode/tree/master/1406-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2491-smallest-even-multiple](https://github.com/Abhijith232373/LeetCode/tree/master/2491-smallest-even-multiple) |
@@ -76,4 +77,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Abhijith232373/LeetCode/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Abhijith232373/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
